@@ -1,0 +1,885 @@
+{
+  "format": 1,
+  "checked_on": "2026-11-28",
+  "upstream_repository": "https://github.com/a792275829-cpu/electricity-toolbox-scripts",
+  "checked_head": "ae792216f6e8b74ce9bdf66431d44c99cea9b487",
+  "previous_report_baseline": "43edde1bd90149c8474e673319423f0275531fe7",
+  "downstream_baseline": "8cdfeae57b85467af3621b437a7df266d9b3456e",
+  "review_document": "docs/upstream-review-2026-11-28.md",
+  "selected_commits": {
+    "7e3a99e106c712113c3335e960a6bfbec10a4164": "weather_helper_and_generator_integration",
+    "ac191ab636e9aa592d9bb4fb20b10604e014e2b9": "styled_workbook_chart_warning_filter"
+  },
+  "tests": {
+    "total": 209,
+    "skipped": 0,
+    "live_weather_sources": [
+      "Open-Meteo",
+      "中国天气网"
+    ],
+    "live_weather_dates": [
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+    ]
+  },
+  "installer_released": false,
+  "previously_ported_report_tag": "v0.1.31 at 43edde1 (adapted in downstream 6f12090)",
+  "next_review_focus": [
+    "海门四/六机模板与动态行定位的完整消费者链",
+    "早报同表价格比较与机组启停变化的日期契约",
+    "Tk表单文件记忆与隔离配置路径",
+    "WPS覆盖确认与取消的Windows队列/浏览器回归",
+    "拓扑/检修模块及20%箭头减速契约"
+  ],
+  "commits": [
+    {
+      "sha": "660c3898d17a7c2459255a4c32e2d5ad74db053c",
+      "date": "2026-11-06",
+      "title": "fix: remove duplicate run status from shared log header",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "edd8d1ebc42c460987ec1e6ed3511782c6e6c474",
+      "date": "2026-11-06",
+      "title": "ui: configure 500kV price threshold in result webpage",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "bde5983f59974fec1145b924728d4df2c3337251",
+      "date": "2026-11-06",
+      "title": "ui: remove 500kV analysis rule summary panel",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "6a7e354dfcd359c1dd578e73398ba6dfd316607e",
+      "date": "2026-11-06",
+      "title": "feat: compare multiple 500kV nodes and lines in topology chart",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "ac8817cb4e25a1cc81d316c3289bf8087e244ee2",
+      "date": "2026-11-06",
+      "title": "ui: widen analysis curves and hide section navigation",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "79c9379490381b206eb3170d75da901e84c3dd2f",
+      "date": "2026-11-06",
+      "title": "ui: float transparent comparison chart over full-width topology",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "f6ce1d21bb06e2166d987d655fdd5f50fb2e7778",
+      "date": "2026-11-06",
+      "title": "ui: compact translucent comparison panel and remove fullscreen mode",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "a21a89b9e37f83639484ba0e994d6664ddfa85a3",
+      "date": "2026-11-06",
+      "title": "fix: align timeline color bands and render initial baseline green",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "bfcbfc3868d7934ed7a02dcdb9ccac9b7ebc4c25",
+      "date": "2026-11-06",
+      "title": "ui: show comparison prices in pointer-following tooltip",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "f67032e68a73b1c8446d2f9c17e43d45a1a8b3b8",
+      "date": "2026-11-06",
+      "title": "feat: add interruptible motion to 500kV map interactions",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "3bc2d0180b127fd24741c41d77440d742861da19",
+      "date": "2026-11-06",
+      "title": "feat: add native 500/220kV topology editor and workbook synchronization",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "9a4c0060961b82f3a09d5f255bd28fbdb41e8b53",
+      "date": "2026-11-06",
+      "title": "ui: default section navigation to maximum price gap",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "98ed05b996179f8bb410d928f9f73e6a0a5979bc",
+      "date": "2026-11-06",
+      "title": "docs: simplify GitHub README and organize module guidance",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "92c6ccab1a9e48bd5f0e280a5905b3a0aa698485",
+      "date": "2026-11-06",
+      "title": "早报与交易分析兼容海门四机及六机出清模板",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "4868d1b1ec3145dfeb4a6e13cd4829e5aedb1bc5",
+      "date": "2026-11-06",
+      "title": "fix: fit topology editor on map and confirm new connections",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "f718cf71e67a5e69fd2dff06e73d53b50e19e0cc",
+      "date": "2026-11-06",
+      "title": "fix: accept market report sheets with blank day narrative",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "d6a536e658d4b8f942fa22d7b43575c84946d70c",
+      "date": "2026-11-06",
+      "title": "feat: add local HTML topology editor with trackpad zoom",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "38d90fd181f0bcc8cf22c4637c7c13bd6f5cc171",
+      "date": "2026-11-06",
+      "title": "fix: validate only consumed workbook fields and support omitted blank inputs",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "a83230b96592bcf49562d8fbafa45b31be0a9a06",
+      "date": "2026-11-06",
+      "title": "refactor: keep browser-only section topology editor",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "e88d798a8755efd2773e5c685a5668836648dfe6",
+      "date": "2026-11-06",
+      "title": "fix: keep topology symbols legible during trackpad zoom",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "c2334034cd90b78202d63e679114f3b863d92ad2",
+      "date": "2026-11-06",
+      "title": "fix: enlarge topology editor type and scale diagram details",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "baf03e9cddfce404720707eb4c3ec93d0759805b",
+      "date": "2026-11-07",
+      "title": "feat: annotate wiring basemap before generating section topology",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "72300ce1bd38a1daedb33fe13da5e9e297aa441f",
+      "date": "2026-11-07",
+      "title": "feat: add reviewable topology prelabels with precision checks",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "4db2e68d39970339f98b8d19e6f72f40af1c064d",
+      "date": "2026-11-07",
+      "title": "fix(topology): abstain on competing station ownership and match bus suffixes",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "5abc1aea8170ef2c86ea7824f11220f2728ae06e",
+      "date": "2026-11-07",
+      "title": "fix(topology): report actual visual review invocation count",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "94413256324ba529e7d17f1c40543916413be474",
+      "date": "2026-11-07",
+      "title": "feat(topology): recover merged labels and abstain on uncertain symbols",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "617c0498ebf30497649c2c8b1f9df01c45491f62",
+      "date": "2026-11-07",
+      "title": "fix(topology): recover merged factory labels with bounded crop retries",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "9cf987ce98dbe500b6991d5ebc52577173d2376c",
+      "date": "2026-11-07",
+      "title": "fix: support six-unit Haimen recaps and shifted realtime sections",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "7a7aa1f4f531c5098df6634d79ef7224938fabe6",
+      "date": "2026-11-07",
+      "title": "feat(topology): propose split-symbol anchors with strict ownership evidence",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "f40ef9f3747d31e2abaecd50ef2484134c6623fd",
+      "date": "2026-11-07",
+      "title": "feat(topology): recover fragmented facility labels and reject solar symbol mismatches",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "d1b7acaadf97cedf24f40be68f7de456f5de4922",
+      "date": "2026-11-07",
+      "title": "feat(topology): bound edge recrops and preserve cross-view station evidence",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "095acc68a85ebbb26a0215493481c49fdc86e739",
+      "date": "2026-11-07",
+      "title": "chore(cleanup): keep reusable payload runtime instead of whole staging",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "494be552a4351308f55d8af37837f56c3da16cb3",
+      "date": "2026-11-07",
+      "title": "Defer openpyxl until topology workbooks are actually read",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "a44516348ffd777e523cd15fa7448e97996d86df",
+      "date": "2026-11-07",
+      "title": "Release macOS v0.1.32 with topology editing and six-unit report support",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "6be5c8d41649e4c5cd5727d12319c323b42534c9",
+      "date": "2026-11-08",
+      "title": "批量上传日志只留上传结果，并打印实际调用的接口",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "9c34e93969e983ccc2bb3e43127f6d0518b9e061",
+      "date": "2026-11-08",
+      "title": "fix: retry transient Qingneng session probes and retain safe diagnostics",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "22058297bcabc31c4a36ff4ad01cbdb59f1d1d70",
+      "date": "2026-11-09",
+      "title": "兼容上网电量新增机组无记录与整条空数组",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "0f9465c83113af519c4940c78a1deb459aeed16b",
+      "date": "2026-11-09",
+      "title": "ci: pin uv 0.13.7 and pass GITHUB_TOKEN to setup-uv",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "650b33ebb69ce41c93e847229b1e1ce25a3f7956",
+      "date": "2026-11-09",
+      "title": "test: align online energy bad-record cases with blank export semantics",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "7b987e8945048540e835f27d960941c35409b49f",
+      "date": "2026-11-09",
+      "title": "fix: 简化南方分公司电力市场日报输出文件名",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "00725121852e67642fd41c878130af0875ce5747",
+      "date": "2026-11-09",
+      "title": "feat: display 500kV line maintenance and add Guangxu topology",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "ff3034b8fafbed84c65aeb6f43b6ee4b5f3f281a",
+      "date": "2026-11-09",
+      "title": "ui: show maintenance start times alongside hovered prices",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "3ad5f69b77bbe21e409b5494d89d6f6f73d21eba",
+      "date": "2026-11-09",
+      "title": "ui: keep maintenance names exclusively in price tooltips",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "56d0d0d9a626b93ffcb7a1db73aa025a07e17fd3",
+      "date": "2026-11-09",
+      "title": "Fix morning report workbook market prices and reuse one data fetch",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "f7d9a12596380832762f074a79057faa3c44b064",
+      "date": "2026-11-09",
+      "title": "Update morning report prices independently of missing online energy",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "80c0ec754deb9710c007668f9397aecc758ece14",
+      "date": "2026-11-09",
+      "title": "Preserve template energy text while updating morning report prices",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "9095a714dfd2715e4311b18314552514ea145e30",
+      "date": "2026-11-10",
+      "title": "fix: include day-ahead energy in Haifeng benefit updates",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "22dcf7fafbd3908718b10f40db5e2fa1b21ec2ec",
+      "date": "2026-11-10",
+      "title": "release: 0.1.33 发布 11月7日至10日未发布改动",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "0d16627dd2106468ff34209c8baef2a2b77ec461",
+      "date": "2026-11-10",
+      "title": "fix: default 500kV analysis to online maintenance collection",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "215cd86c08b04541e3aca142d8bf4220ef881b38",
+      "date": "2026-11-10",
+      "title": "fix: remove local maintenance snapshot from analysis forms",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "5241f80bd02b252a9ce22a25501846f80a872b7a",
+      "date": "2026-11-10",
+      "title": "fix: match decimal voltage levels in maintenance disclosure",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "2f54e1b2ec084dca688b7c7989c8ca5598aff56e",
+      "date": "2026-11-11",
+      "title": "feat(wps): add persistent option to preserve nonempty target cells",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "9d6ed8aea75a47537a071084a8dd15e900b2412b",
+      "date": "2026-11-11",
+      "title": "fix(wps): refresh online source titles and worksheet choices",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "374e8c9a564057ad6df275dd7d15458f83efb28f",
+      "date": "2026-11-11",
+      "title": "feat: 汇总海风节点96点日前实时电价",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "8021edb819497ab261501f36bb9222ff0d545021",
+      "date": "2026-11-11",
+      "title": "feat: 追加全省96点日前实时电价汇总",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "d7ae758ceb50a9c2b83285c8611936b2ab91fabf",
+      "date": "2026-11-12",
+      "title": "fix: guard morning clearing prices against missing data and cancellation",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "594587fc87544004d41b09408e8bce9fea44e853",
+      "date": "2026-11-12",
+      "title": "fix: compare realtime power output with same-day day-ahead forecast",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "c2a052dfdadac020acb29fe9524bfc94bff66f85",
+      "date": "2026-11-12",
+      "title": "fix: read clearing-day market deltas from day-ahead brief A41",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "f2de4ef62e81824f6aa0e10951744a0514d0ee3d",
+      "date": "2026-11-12",
+      "title": "Sync the WPS config round-trip test with the overwrite option",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "32e7cc2d7b8e3cf546643c8b6ab21548b8cd0e19",
+      "date": "2026-11-12",
+      "title": "Release macOS v0.1.34 with clearing summaries and the WPS overwrite option",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "ef9644350e9d5341181e9eb76a0bce0af6973be4",
+      "date": "2026-11-16",
+      "title": "Align report business rules with Windows while preserving data validation",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "4498dcef6265ef2d16c727be4ae792152d14cddb",
+      "date": "2026-11-16",
+      "title": "Guard macOS uploads and workbook updates against ambiguous data",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "4f60917078198bbe0404c3c272659754e5f13dfb",
+      "date": "2026-11-16",
+      "title": "Restore original province template reuse and C2 handling",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "56b0a15c3c5bbdbfb5bb2f612bdc497a58b33c3c",
+      "date": "2026-11-16",
+      "title": "Release macOS v0.1.35 with province template reuse and write guards",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "1e28a989093b2e1c575d296fe6ae6b7dee8909f1",
+      "date": "2026-11-16",
+      "title": "Keep hdiutil's reason when the release image build fails",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "448f8c030ef2231c8344e3d07dda1eb93e136ed2",
+      "date": "2026-11-17",
+      "title": "Add isolated macOS accessibility pilot and record AX acceptance gaps",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "c05756053de0e12def656b54f423ff04782b9be2",
+      "date": "2026-11-17",
+      "title": "Add offline React WebView pilot with native macOS AX acceptance",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "1ede854bd2c0af30187e795929d10172a2ff0efd",
+      "date": "2026-11-17",
+      "title": "feat(desktop): reproduce all toolbox pages in isolated React WebView",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "dbbfce31b8cc7b1101493561d890a9192685037f",
+      "date": "2026-11-17",
+      "title": "fix(desktop): validate live WebView workflows and preserve task diagnostics",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "7e3a99e106c712113c3335e960a6bfbec10a4164",
+      "date": "2026-11-17",
+      "title": "fix: fail over morning weather requests after TLS timeouts",
+      "status": "selected_and_tested",
+      "scope": "weather_helper_and_generator_integration",
+      "reason": null
+    },
+    {
+      "sha": "ed2a4f255fbd72c8a8917f089eed9f4ca2202ff3",
+      "date": "2026-11-17",
+      "title": "feat(desktop): connect every WebView business action to live workflows",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "27847f7a5c84a5ee5634e75d7d77267bbfbd0b45",
+      "date": "2026-11-17",
+      "title": "fix: match actual group daily status and generate built-in province data",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "da5d2efc93c65ea99595c4178044c8884d8164c7",
+      "date": "2026-11-17",
+      "title": "Load playwright only when the private uploader opens a browser",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "70686adb7986b41191daf092b9cfffbe530071b5",
+      "date": "2026-11-17",
+      "title": "Release macOS v0.1.36 with the WebView source UI and upload fixes",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "0b55aabefba119c4efac5ff094ea06eb764ded1d",
+      "date": "2026-11-17",
+      "title": "feat(desktop): provide an explicit live business login entry",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "c86635d89527f02ebe917fb3cf29c7de7b62ace4",
+      "date": "2026-11-17",
+      "title": "Wait for the canvas to settle before asserting the wheel pan delta",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "f3b611b248f3513773cace55af70cb356f9a326f",
+      "date": "2026-11-17",
+      "title": "Fold the WebView login entry into v0.1.36 notes",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "18efe585a59bcd8748cf8c8a9ef300de700004a6",
+      "date": "2026-11-17",
+      "title": "Record the final test count for v0.1.36",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "4076462f6756c8bae9071c9da3c0d37ec31c8dd5",
+      "date": "2026-11-17",
+      "title": "Align WebView login entrances with original UI",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "7c4ae8139c5d4965419cf260fcade857d560d13d",
+      "date": "2026-11-17",
+      "title": "Match WPS login status colors to original UI",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "b48fd3769438d470fbb528da1f6c84e891a11034",
+      "date": "2026-11-17",
+      "title": "Simplify morning report page actions",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "e55f18a0486b842bc7eaaaaab5937af1bcea634f",
+      "date": "2026-11-17",
+      "title": "Complete WebView manual market data editing and validation",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "ac191ab636e9aa592d9bb4fb20b10604e014e2b9",
+      "date": "2026-11-17",
+      "title": "Handle unsupported chart warnings in market report input reading",
+      "status": "selected_and_tested",
+      "scope": "styled_workbook_chart_warning_filter",
+      "reason": null
+    },
+    {
+      "sha": "a512c14b9ad2deb9866d4ac6835c83fd4054d4c6",
+      "date": "2026-11-17",
+      "title": "Match online energy log height to wind forecast page",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "aadf8b4c00aa4b486fe4067cbdf13cdfc41dcd1a",
+      "date": "2026-11-17",
+      "title": "Match WebView Dock icon scale to original macOS UI",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "a8316206dfdb5efd9bfc5e7e28376d3e1a46c38d",
+      "date": "2026-11-17",
+      "title": "Fix province day-ahead price comparison for 降低 wording",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "d3d3e78780a17caca7e0b3af0de899cedb021f24",
+      "date": "2026-11-18",
+      "title": "更新 WPS 写入默认配置并排除交换文件链接",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "e591124be42a4a510f719dfa1337bb47f6454948",
+      "date": "2026-11-18",
+      "title": "按电厂换算导出上网电量",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "d81b7e766a4bc4c227e549f0637cde8aa953a2d8",
+      "date": "2026-11-18",
+      "title": "发布 v0.1.37：上网电量单位换算、WPS配置链接清理、日报均价修复与WebView多项对齐",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "ce3042763a745cf6b3c61ba6be71554ab27d0b6b",
+      "date": "2026-11-18",
+      "title": "同步 WebView 上网电量样例和 WPS 配置读取",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "8f8c957925f7a8d1c120cd93bfd34baec0c031f0",
+      "date": "2026-11-18",
+      "title": "修复工具箱任务取消和 WPS 空闲退出",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "c731d5bd58cf6138631e24c3c434b01b7273105e",
+      "date": "2026-11-18",
+      "title": "Fix morning report day-ahead price comparison",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "a917e78c9508ecc9e85e8dd23c64db3a08cde50a",
+      "date": "2026-11-18",
+      "title": "Handle morning report wording variations without losing metrics",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "f86076f322c39b3d9c85c109c8917e81c2c88fac",
+      "date": "2026-11-18",
+      "title": "Read clearing-day price and comparison from the same brief",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "5bb753835c051f6f63fb1ee46e273584bac3ddb9",
+      "date": "2026-11-19",
+      "title": "Pair morning startup metrics and guard missing comparisons",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "bec033cf2b97fe7a6275ec7fc5411f85f74683bd",
+      "date": "2026-11-20",
+      "title": "Detect morning report unit transitions from day-ahead energy",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "159153b7c450788c8a59c0974c2e88c05801c40c",
+      "date": "2026-11-20",
+      "title": "发布 v0.1.38：早报机组启停与日前均价取数修复、WPS任务取消及WebView配置对齐",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "640fe1a4028fe39547003927c196fc3b58c75c95",
+      "date": "2026-11-20",
+      "title": "改善出力受限报告和500kV拓扑网页的窄屏与键盘操作",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "8c13c630449422660164114f6d8bde941eb8cd1c",
+      "date": "2026-11-20",
+      "title": "优化出力受限报告与500kV分析页面的视觉层级",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "657ba5b679fd1bef96573cb22e068365544269de",
+      "date": "2026-11-20",
+      "title": "发布 v0.1.39：出力受限报告与500kV断面网页视觉层级及窄屏键盘操作优化",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "e6df88cc1901daae65b0d54379c6efbc511ba89e",
+      "date": "2026-11-20",
+      "title": "市场表更新支持选择日前日期范围",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "5828153b7a3971640433593dd5477f99a41ce8af",
+      "date": "2026-11-25",
+      "title": "发布 v0.1.40：市场表更新支持选择日前日期范围",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "26af373fe9b123e152b666ce9203cdee74e978e4",
+      "date": "2026-11-25",
+      "title": "将 WebView 合并为源码调试默认入口",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "fd51b74052fc9d4135eadd423193f4fc8f359369",
+      "date": "2026-11-25",
+      "title": "Remember selected files in toolbox forms",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "022ae6bbbbb6afed04b35f2c708e9110c9262c2d",
+      "date": "2026-11-25",
+      "title": "Confirm WPS writes before overwriting target cells",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    },
+    {
+      "sha": "ae792216f6e8b74ce9bdf66431d44c99cea9b487",
+      "date": "2026-11-26",
+      "title": "Accelerate topology imports and WPS formula checks with Rust",
+      "status": "reviewed_not_selected",
+      "scope": null,
+      "reason": "保留于待办；未纳入本轮天气与图表读取修复，不代表已合入或兼容"
+    }
+  ]
+}

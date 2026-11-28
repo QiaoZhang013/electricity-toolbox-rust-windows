@@ -74,7 +74,8 @@ def generate_offline(directory: Path, *, blank_online=False, missing_online=Fals
         book.save(sources[0])
         book.close()
     before = [hashlib.sha256(path.read_bytes()).hexdigest() for path in sources]
-    with patch("fetch_daily_data.run_daily_data", return_value=website_payload()), patch.object(report, "replace_weather_prefix"):
+    weather = dict(source="offline-fixture", text="未来三天多云，气温13℃-28℃，")
+    with patch("fetch_daily_data.run_daily_data", return_value=website_payload()), patch.object(report, "replace_weather_prefix", return_value=weather):
         document, audit = report.generate(
             "2026-11-06", report.LOCAL_TEMPLATE_PATH, directory / "output",
             online_workbook=sources[0], day_ahead_workbook=sources[1], daily_clearing_workbook=sources[2],
@@ -102,6 +103,7 @@ class GenerateReportEndToEndTests(unittest.TestCase):
             self.assertEqual(audit["startupStatusParagraphs"], 8)
             self.assertIsNone(audit["onlineEnergyError"])
             self.assertIsNone(audit["unitStatusError"])
+            self.assertEqual(audit["weatherSource"]["source"], "offline-fixture")
             self.assertTrue(audit["spotDeviationFilled"])
             self.assertEqual(audit["plantStrategiesMissing"], [])
             company = next(row for row in saved.tables[0].rows if row.cells[0].text.replace(" ", "") == "分公司火电")
